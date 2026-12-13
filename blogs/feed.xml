@@ -6,6 +6,13 @@
     <description>Writing on software engineering, AI, and whatever else I'm building.</description>
     <language>en-us</language>
     <item>
+      <title>Hybrid search is the easy part: a guide to RAG over case studies and spreadsheets</title>
+      <link>https://sameershanbhag.com/blogs/posts/hybrid-search-is-the-easy-part-a-guide-to-rag-over-case-studies-and-spreadsheets/</link>
+      <guid>https://sameershanbhag.com/blogs/posts/hybrid-search-is-the-easy-part-a-guide-to-rag-over-case-studies-and-spreadsheets/</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A practical guide to cleaning, chunking, BM25, HNSW, Reciprocal Rank Fusion, recency, prompt ordering, access control and the UX that makes people actually use a RAG system.</description>
+    </item>
+    <item>
       <title>Hello, world — this blog is HTML all the way down</title>
       <link>https://sameershanbhag.com/blogs/posts/hello-world/</link>
       <guid>https://sameershanbhag.com/blogs/posts/hello-world/</guid>
